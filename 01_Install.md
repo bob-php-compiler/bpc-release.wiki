@@ -1,0 +1,41 @@
+BPC currently consists of three parts:
+
+1. bpc-common-VERSION.tar.gz
+2. bpc-compiler-VERSION.tar.gz
+3. libapache2-mod-bpc.tar.gz (optional, only for web projects)
+
+**Notice**
+
+1. All BPC related files installed to `/usr/local`.
+2. BPC currently only tested on **Ubuntu-18.04-amd64**, other platforms may worked but not tested.
+
+## 1. Install bpc-common-VERSION.tar.gz
+
+```shell
+$ sudo apt install libmysqlclient20
+$ sudo tar -C / -zxf bpc-common-VERSION.tar.gz
+$ sudo ldconfig
+```
+
+## 2. Install bpc-compiler-VERSION.tar.gz
+
+```shell
+$ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev
+$ sudo tar -C / -zxf bpc-compiler-VERSION.tar.gz
+```
+
+now the `bpc` compiler should be work:
+
+```shell
+$ bpc
+bpc/x.x.x
+Usage: bpc [options] <input-files> [-- script args]
+see bpc -h for help with command line options
+```
+
+@see [Basic Usage](02_Basic_usage.md) to compile your first php program.
+
+## 3. Install libapache2-mod-bpc.tar.gz
+
+@see [mod_bpc](07_mod_bpc.md)
+
