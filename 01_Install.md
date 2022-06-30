@@ -33,9 +33,9 @@ Usage: bpc [options] <input-files> [-- script args]
 see bpc -h for help with command line options
 ```
 
-@see [Basic Usage](02_Basic_usage.md) to compile your first php program.
+@see [Basic Usage](02_Basic_usage) to compile your first php program.
 
 ## 3. Install libapache2-mod-bpc.tar.gz
 
-@see [mod_bpc](07_mod_bpc.md)
+@see [mod_bpc](07_mod_bpc)
 
