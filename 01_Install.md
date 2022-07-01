@@ -8,6 +8,7 @@ BPC currently consists of three parts:
 
 1. All BPC related files installed to `/usr/local`.
 2. BPC currently only tested on **Ubuntu-18.04-amd64**, other platforms may worked but not tested.
+3. BPC contains `bigloo`, if you have installed your own bigloo, you'd better start with a new machine to try BPC.
 
 ## 1. Install bpc-common-VERSION.tar.gz
 
@@ -38,4 +39,3 @@ see bpc -h for help with command line options
 ## 3. Install libapache2-mod-bpc.tar.gz
 
 @see [mod_bpc](07_mod_bpc)
-
