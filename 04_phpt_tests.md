@@ -4,6 +4,6 @@ BPC is highly compatible with PHP, you can check it by run phpt tests.
 
 BPC targets PHP 7.2.19, so we copy PHP's phpt tests from PHP 7.2.19 release.
 
-@see [bpc-php-7.2.19-tests](https://github.com/heguangyu5/bpc-php-7.2.19-tests)
+@see [bpc-php-7.2.19-tests](https://github.com/bob-php-compiler/bpc-php-7.2.19-tests)
 
 Before we implement all the extensions, you can only run the phpt tests by folder or by list or by single, but not run them in a whole.
