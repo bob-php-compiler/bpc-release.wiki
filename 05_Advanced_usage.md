@@ -69,14 +69,9 @@ generate code
   [2/3] /tmp/bpc/inc1.php
   [3/3] /tmp/bpc/main.php
 output prologue
-compiling
-  [1/5] sayhi.scm
-  [2/5] b639e545d129327b71b1b028cad6d0b0.scm
-  [3/5] 77ea79736108cece0883d8d075bc6d0d.scm
-  [4/5] d9b8ec4593c27b01aa7f52a92a7132f8.scm
-  [5/5] sayhi-classes.scm
-creating console binary: sayhi (statically linked)
-
+generate build.ninja
+run ninja
+[6/6] link ../sayhi (statically linked)
 $ ldd sayhi 
 	linux-vdso.so.1 (0x00007ffcd3a8a000)
 	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fa41f007000)
@@ -139,13 +134,9 @@ generate code
   [2/3] /tmp/bpc/inc1.php
   [3/3] /tmp/bpc/main.php
 output prologue
-compiling
-  [1/5] main.scm
-  [2/5] b639e545d129327b71b1b028cad6d0b0.scm
-  [3/5] 77ea79736108cece0883d8d075bc6d0d.scm
-  [4/5] d9b8ec4593c27b01aa7f52a92a7132f8.scm
-  [5/5] main-classes.scm
-creating console binary: main (dynamically linked)
+generate build.ninja
+run ninja
+[6/6] link ../main (dynamically linked)
 ```
 
 ## 3. compile php files to .so
@@ -186,14 +177,9 @@ generate code
   [1/2] /tmp/bpc/sayhi/inc2.php
   [2/2] /tmp/bpc/sayhi/inc1.php
 output prologue
-compiling
-  [1/5] sayhi-make-lib.scm
-  [2/5] sayhi.scm
-  [3/5] 99afe0ddcf9b54add48ca7852a02dbd0.scm
-  [4/5] 1bc2bfd2e3c538489e3ca0f841c8c64d.scm
-  [5/5] sayhi-classes.scm
-linking shared library: libsayhi_u-4.4a.so
-linking static library: libsayhi_u-4.4a.a
+generate build.ninja
+run ninja
+[8/8] linking shared library: ../libsayhi_u-4.4a.so
 ```
 
 The final output are four files:
@@ -390,4 +376,3 @@ Stack trace:
 #0 {main}
   thrown in bpc/err.php on line 5
 ```
-

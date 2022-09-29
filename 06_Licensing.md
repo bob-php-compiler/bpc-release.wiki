@@ -43,14 +43,15 @@ $ cat -n hello.php
 $ bpc --expired-date 2030-12-31 --min-checks 10 hello.php
 $ tree .bpc-build-XXXX/
 .bpc-build-XXXX/
-├── a26c1e0efe496cba567475b9d1e761c4.scm
-├── a26c1e0efe496cba567475b9d1e761c4.scm.o
+├── 1f38f36f0f9ea0a327debe3274fd0627.scm
+├── 1f38f36f0f9ea0a327debe3274fd0627_u.o
+├── build.ninja
 ├── hello-classes.scm
-├── hello-classes.scm.o
+├── hello-classes_u.o
 ├── hello.scm
-└── hello.scm.o
+└── hello_u.o
 
-0 directories, 6 files
+0 directories, 7 files
 $ vi .bpc-build-XXXX/a26c1e0efe496cba567475b9d1e761c4.scm
 ```
 

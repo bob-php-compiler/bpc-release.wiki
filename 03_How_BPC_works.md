@@ -12,13 +12,14 @@ $ bpc a.php
 $ tree .bpc-build-XXXX/
 .bpc-build-XXXX/
 ├── 8d2a07c8f631ccabba61a414d7fd2cfc.scm
-├── 8d2a07c8f631ccabba61a414d7fd2cfc.scm.o
+├── 8d2a07c8f631ccabba61a414d7fd2cfc_u.o
 ├── a-classes.scm
-├── a-classes.scm.o
+├── a-classes_u.o
 ├── a.scm
-└── a.scm.o
+├── a_u.o
+└── build.ninja
 
-0 directories, 6 files
+0 directories, 7 files
 ```
 
 `a.scm` is the program entry.
@@ -37,16 +38,17 @@ $ bpc --bopt -rm a.php
 $ tree .bpc-build-XXXX/
 .bpc-build-XXXX/
 ├── 8d2a07c8f631ccabba61a414d7fd2cfc.scm
-├── 8d2a07c8f631ccabba61a414d7fd2cfc.scm.c
-├── 8d2a07c8f631ccabba61a414d7fd2cfc.scm.o
+├── 8d2a07c8f631ccabba61a414d7fd2cfc_u.c
+├── 8d2a07c8f631ccabba61a414d7fd2cfc_u.o
 ├── a-classes.scm
-├── a-classes.scm.c
-├── a-classes.scm.o
+├── a-classes_u.c
+├── a-classes_u.o
 ├── a.scm
-├── a.scm.c
-└── a.scm.o
+├── a_u.c
+├── a_u.o
+└── build.ninja
 
-0 directories, 9 files
+0 directories, 10 files
 ```
 
 Now you see the `.c` files.
@@ -83,11 +85,9 @@ output classes
 generate code
   [1/1] /tmp/bpc/a.php
 output prologue
-compiling
-  [1/3] a.scm
-  [2/3] 8d2a07c8f631ccabba61a414d7fd2cfc.scm
-  [3/3] a-classes.scm
-creating console binary: a (dynamically linked)
+generate build.ninja
+run ninja
+[4/4] link ../a (dynamically linked)
 ```
 
 and you can pass `-v2` or `-v3` or `-v4` to see more details if you like.

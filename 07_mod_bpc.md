@@ -26,7 +26,7 @@ and hold on here, if you try to `restart` apache, you will fail.
 ```shell
 $ mkdir /tmp/bpchello
 $ cd /tmp/bpchello/
-$ cat -n hello.php 
+$ cat -n hello.php
      1	<html>
      2	<head>
      3	<link rel="stylesheet" href="hello.css">
@@ -36,7 +36,7 @@ $ cat -n hello.php
      7	<script src="hello.js"></script>
      8	</body>
      9	</html>
-$ cat -n hello.css 
+$ cat -n hello.css
      1	body {
      2	    padding: 30px;
      3	}
@@ -45,9 +45,9 @@ $ cat -n hello.css
      6	    border: 1px solid #ddd;
      7	    padding: 15px;
      8	}
-$ cat -n hello.js 
+$ cat -n hello.js
      1	document.getElementsByTagName('h1')[0].innerHTML += '<br>Hello from hello.js';
-$ cat -n phpinfo.php 
+$ cat -n phpinfo.php
      1	<?php
      2	
      3	phpinfo();

@@ -10,10 +10,14 @@ BPC currently consists of three parts:
 2. BPC currently only tested on **Ubuntu-18.04-amd64**, other platforms may worked but not tested.
 3. BPC contains `bigloo`, if you have installed your own bigloo, you'd better start with a new machine to try BPC.
 
+**Prerequisites**
+
+1. BPC needs `ninja >= 1.11.0`, ninja simply just one executable binary, you can download the latest version and install it to `/usr/local/bin/ninja`.
+
 ## 1. Install bpc-common-VERSION.tar.gz
 
 ```shell
-$ sudo apt install libmysqlclient20 libgd3
+$ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4
 $ sudo tar -C / -zxf bpc-common-VERSION.tar.gz
 $ sudo ldconfig
 ```
@@ -21,7 +25,7 @@ $ sudo ldconfig
 ## 2. Install bpc-compiler-VERSION.tar.gz
 
 ```shell
-$ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev
+$ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libzip-dev
 $ sudo tar -C / -zxf bpc-compiler-VERSION.tar.gz
 ```
 
