@@ -1,3 +1,7 @@
+**Download BPC latest release tarball from [release page](https://github.com/bob-php-compiler/bpc-release/releases).**
+
+
+
 BPC currently consists of three parts:
 
 1. bpc-common-VERSION.tar.gz
@@ -13,6 +17,8 @@ BPC currently consists of three parts:
 **Prerequisites**
 
 1. BPC needs `ninja >= 1.11.0`, ninja simply just one executable binary, you can download the latest version and install it to `/usr/local/bin/ninja`.
+
+
 
 ## 1. Install bpc-common-VERSION.tar.gz
 
