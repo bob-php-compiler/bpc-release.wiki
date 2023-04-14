@@ -1,4 +1,4 @@
-**Download BPC latest release tarball from [release page](https://github.com/bob-php-compiler/bpc-release/releases).**
+**Download BPC latest release tarballs from [release page](https://github.com/bob-php-compiler/bpc-release/releases).**
 
 
 
