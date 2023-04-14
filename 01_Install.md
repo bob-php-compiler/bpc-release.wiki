@@ -16,7 +16,7 @@ BPC currently consists of three parts:
 
 **Prerequisites**
 
-1. BPC needs `ninja >= 1.11.0`, ninja simply just one executable binary, you can download the latest version and install it to `/usr/local/bin/ninja`.
+1. BPC needs `ninja >= 1.11.0`, ninja simply just one executable binary, you can [download the latest version](https://github.com/ninja-build/ninja/releases) and install it to `/usr/local/bin/ninja`.
 
 
 
