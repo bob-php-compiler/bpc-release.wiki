@@ -23,7 +23,7 @@ BPC currently consists of three parts:
 ## 1. Install bpc-common-VERSION.tar.gz
 
 ```shell
-$ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4
+$ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4 libevent-core-2.1.6
 $ sudo tar -C / -zxf bpc-common-VERSION.tar.gz
 $ sudo ldconfig
 ```
@@ -31,7 +31,7 @@ $ sudo ldconfig
 ## 2. Install bpc-compiler-VERSION.tar.gz
 
 ```shell
-$ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libzip-dev
+$ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libzip-dev libevent-dev
 $ sudo tar -C / -zxf bpc-compiler-VERSION.tar.gz
 ```
 
