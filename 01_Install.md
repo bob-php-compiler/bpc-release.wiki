@@ -23,7 +23,7 @@ BPC currently consists of three parts:
 ## 1. Install bpc-common-VERSION.tar.gz
 
 ```shell
-$ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4 libevent-core-2.1.6
+$ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4 libevent-core-2.1-6
 $ sudo tar -C / -zxf bpc-common-VERSION.tar.gz
 $ sudo ldconfig
 ```
