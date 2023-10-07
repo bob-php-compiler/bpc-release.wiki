@@ -17,9 +17,11 @@ $ tree .bpc-build-XXXX/
 ├── a-classes_u.o
 ├── a.scm
 ├── a_u.o
-└── build.ninja
+├── build.ninja
+├── main.c
+└── main_u.o
 
-0 directories, 7 files
+0 directories, 9 files
 ```
 
 `a.scm` is the program entry.
@@ -46,9 +48,11 @@ $ tree .bpc-build-XXXX/
 ├── a.scm
 ├── a_u.c
 ├── a_u.o
-└── build.ninja
+├── build.ninja
+├── main.c
+└── main_u.o
 
-0 directories, 10 files
+0 directories, 12 files
 ```
 
 Now you see the `.c` files.

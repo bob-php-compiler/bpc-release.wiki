@@ -14,11 +14,12 @@ The base theory is super simple and straightforward:
 > 
 > locate one condition takes some time, and What if there are **hundreds of thousands** conditions ?
 
-BPC currently support there types of licensing check:
+BPC currently support four types of licensing check:
 
 1. server signature
-2. expired date
-3. fixed time
+2. public key
+3. expired date
+4. fixed time
 
 and we could add more if needed.
 
@@ -49,9 +50,11 @@ $ tree .bpc-build-XXXX/
 ├── hello-classes.scm
 ├── hello-classes_u.o
 ├── hello.scm
-└── hello_u.o
+├── hello_u.o
+├── main.c
+└── main_u.o
 
-0 directories, 7 files
+0 directories, 9 files
 $ vi .bpc-build-XXXX/a26c1e0efe496cba567475b9d1e761c4.scm
 ```
 

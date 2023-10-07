@@ -2,11 +2,10 @@
 
 
 
-BPC currently consists of three parts:
+BPC consists of two parts:
 
 1. bpc-common-VERSION.tar.gz
 2. bpc-compiler-VERSION.tar.gz
-3. libapache2-mod-bpc.tar.gz (optional, only for web projects)
 
 **Notice**
 
@@ -45,7 +44,3 @@ see bpc -h for help with command line options
 ```
 
 @see [Basic Usage](02_Basic_usage) to compile your first php program.
-
-## 3. Install libapache2-mod-bpc.tar.gz
-
-@see [mod_bpc](07_mod_bpc)
