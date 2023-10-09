@@ -1,6 +1,20 @@
+## Try BPC Compiler with Docker
+
+```shell
+docker run -it heguangyu5/bpc-compiler
+```
+
+@see [Basic Usage](02_Basic_usage) to compile your first php program.
+
+If license expired, run with a new license file:
+
+```shell
+docker run -v /path/to/YOUR.license:/usr/local/etc/bpc.license -it heguangyu5/bpc-compiler
+```
+
+## Manual Installation
+
 **Download BPC latest release tarballs from [release page](https://github.com/bob-php-compiler/bpc-release/releases).**
-
-
 
 BPC consists of two parts:
 
@@ -19,7 +33,7 @@ BPC consists of two parts:
 
 
 
-## 1. Install bpc-common-VERSION.tar.gz
+### 1. Install bpc-common-VERSION.tar.gz
 
 ```shell
 $ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4 libevent-core-2.1-6
@@ -27,7 +41,7 @@ $ sudo tar -C / -zxf bpc-common-VERSION.tar.gz
 $ sudo ldconfig
 ```
 
-## 2. Install bpc-compiler-VERSION.tar.gz
+### 2. Install bpc-compiler-VERSION.tar.gz
 
 ```shell
 $ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libwebp-dev libzip-dev libevent-dev
