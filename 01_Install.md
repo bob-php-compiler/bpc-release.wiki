@@ -24,7 +24,7 @@ BPC consists of two parts:
 **Notice**
 
 1. All BPC related files installed to `/usr/local`.
-2. BPC currently tested on **Ubuntu-18.04/24.04-amd64**, other platforms may worked but not tested.
+2. BPC currently tested on **Ubuntu-18.04/20.04/22.04/24.04-amd64**, other platforms may worked but not tested.
 3. BPC contains `bigloo`, if you have installed your own bigloo, you'd better start with a new machine to try BPC.
 
 **Prerequisites**
@@ -39,6 +39,12 @@ BPC consists of two parts:
 # Ubuntu 18.04
 $ sudo apt install glib-networking libmysqlclient20 libgd3 libexif12 libzip4 libevent-core-2.1-6
 
+# Ubuntu 20.04
+$ sudo apt install libmysqlclient21 libgd3 libexif12 libzip5 libevent-core-2.1-7
+
+# Ubuntu 22.04
+$ sudo apt install glib-networking libmysqlclient21 libgd3 libexif12 libzip4
+
 # Ubuntu 24.04
 $ sudo apt install glib-networking libmysqlclient21 libexif12 libzip4t64 libpcre3
 
@@ -50,10 +56,7 @@ $ sudo ldconfig
 ### 2. Install bpc-compiler-VERSION.tar.gz
 
 ```shell
-# Ubuntu 18.04
-$ sudo apt install build-essential libgmp-dev libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libwebp-dev libzip-dev libevent-dev
-
-# Ubuntu 24.04
+# Ubuntu 18.04/20.04/22.04/24.04
 $ sudo apt install build-essential libgmp-dev
 
 # install bpc-compiler
