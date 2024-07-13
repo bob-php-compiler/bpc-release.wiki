@@ -29,6 +29,21 @@ $ ldd sayhi
 
 Compile with `--static` option will create static linked executable.
 
+First we need install `xxx-dev` packages for static link.
+
+```shell
+# Ubuntu 18.04
+sudo apt install libpcre3-dev libunistring-dev libglib2.0-dev libargon2-0-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libwebp-dev libzip-dev libevent-dev
+
+# Ubuntu 20.04/22.04
+sudo apt install libpcre3-dev libunistring-dev libglib2.0-dev libargon2-dev libmagic-dev libbz2-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libwebp-dev libzip-dev libevent-dev
+
+# Ubuntu 24.04
+sudo apt install libpcre3-dev libunistring-dev libglib2.0-dev libargon2-dev libmagic-dev libcurl4-openssl-dev libmysqlclient-dev libsqlite3-dev libxml2-dev libgd-dev libexif-dev libwebp-dev libzip-dev libevent-dev
+```
+
+Then, compile.
+
 ```shell
 $ bpc -v --static -o sayhi main.php inc1.php inc2.php
 bpc/x.x.x
@@ -80,7 +95,7 @@ $ ldd sayhi
 	...
 ```
 
-Now the `libphp-*.so` and `libbigloo*.so` are all static linked, and there are still many others `.so` files not static linked, that's because these `.so` files come with **Ubuntu-18.04-amd64** by default, so we don't want to static link with them.
+Now the `libphp-*.so` and `libbigloo*.so` are all static linked, and there are still many others `.so` files not static linked, that's because these `.so` files come with **Ubuntu-18.04/20.04/22.04/24.04-amd64** by default, so we don't want to static link with them.
 
 ## 2. compile many php files
 
